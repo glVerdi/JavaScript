@@ -24,7 +24,7 @@ o null será nulo, irá ficar sem nada.
 exemplo:
     vaga a1 = null
 
-variável irá ser var ou let. Os nomes serão o que vier logo após o var e depois do recebe (=) será o valor que as variáveis irão receber. 
+variável pode ser var, let ou const. Os nomes serão o que vier logo após o var e depois do recebe (=) será o valor que as variáveis irão receber. 
 exemplo:
     var n1 =5
     var n2 = 8.5
@@ -56,3 +56,23 @@ O typeof serve para saber o tipo da variável
 Para entrar no node pelo vscode, digitar node e para sair .exit
 Para sair do terminal digitar exit
 Limpar a tela control + l, tanto para o node e para o terminal
+
+window.prompt trata sempre como string, mesmo que eu digite um número
+Para ser considerado uma adição tem que ser number + number
+Para ser considerado uma concatenação tem que ser string + string
+
+Conversão de uma string para um número interio: Number.parseInt(n)
+Conversão de uma string para um número de ponto flutuante: Number.parseFloat(n)
+Conversão de uma string para um número, decide pelo número que recebeu: number(n)
+
+Conversão de um número para uma string: String(n) e n.toString()
+
+O formatador de strings, se usa um template de string, com `Estou aprendendo ${s}`, usando crase, para escrever uma frase com várias variáveis 
+s.length, me diz quantas letras tem a string
+s.toUpperCase(), coloca tudo em MAIÚSCULA
+s.tolOWERCase(), coloca tudo em minúscula
+
+Formatar número:
+    Em duas casas decimais é: n1.toFixed(2)
+    Para trocar a vírgula por ponto: n1.toFixed(2).replace('.', ',')
+    Para localizar o número para o lugar onde está, colocando o R$ caso for no Brasil: n1.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'}) e no navegador irá colocar a vírgula e ponto no lugar certo
