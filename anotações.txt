@@ -1,0 +1,11 @@
+Bibliografia: 
+JavaScript: O guia definitivo - comandos até certo ponto
+JavaScript: Guia do Programador
+Guia de referênia do mozilla: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript
+Guia de referência do ecma: https://ecma-international.org/publications-and-standards/standards/ecma-262/
+
+O conteúdo é usado a linguagem HTML
+O design é CSS
+A interatividade do lado do cliente é usado a linguagem JavaScript
+
+Unir o conteúdo, o estilo e a interatividade para desenvolver um site
