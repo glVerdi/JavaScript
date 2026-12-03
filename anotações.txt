@@ -104,6 +104,6 @@ Operadores:
              Primeiro se faz os operadores aritméticos, depois os relacionais e por último os lógicos
              Primeiro se faz o !, depoi o && e por último o ||
 
-    ternário: 
+    ternário: média >= 7.0 ? 'Aprovado' : "Reprovado" -> Se o a méida for maior ou igual a 7 mostra aprovado senão reprovado
     
 
