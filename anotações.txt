@@ -76,3 +76,34 @@ Formatar número:
     Em duas casas decimais é: n1.toFixed(2)
     Para trocar a vírgula por ponto: n1.toFixed(2).replace('.', ',')
     Para localizar o número para o lugar onde está, colocando o R$ caso for no Brasil: n1.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'}) e no navegador irá colocar a vírgula e ponto no lugar certo
+
+Operadores:
+    aritméticos: + (Adição), - (Subtração), * (Multiplicação), / (Divisão real), % (Resto da divisão inteira) e ** (Potenciação). Tem uma ordem de precedencia: primeiro os parenteses, depois a potenciação, depois a multiplicação, divisão e resto e depois adção e subtração, fazer das esquerda para a direita 
+
+    atribuição: simples (=) e auto atribuições: var n = 3, n = n + 4, logo o n primeiro vale 3 e depois o n vale 7 e se quiser simplificar fazer: n+= 4
+
+    incremento: var x = 5, x = x + 1, logo o x primeiro vale 5 e depois ficará 6. O x + x 1 irá ficar x++ 
+
+    relacionais: > (maior), < (menor), >= (maior ou igual), <= (menor ou igual), == (igual) e != (diferente), irá retornar um valor booleano, true ou false. Primeiro se faz os operadores aritméticos e depois os relacionais
+        Identidade: 5 === '5' -> false, se fale 5 é identico a 5, pois testa se é do mesmo tipo e o mesmo valor. 5 == 5 -> true, 5 == '5' -> true. Não testa o tipo, somente o mesmo valor. 
+        Desigual restrito: 5 !== '5' -> false, se fala 5 é desigual restrito a 5, pois testa se é do mesmo tipo e o mesmo valor, logo são de outros tipo, por isso dá true.
+    
+    lógicos: ! (Negação): !true -> false
+                          !false -> true, 
+
+             && (conjunção - e lógico): true && treu -> true
+                                        true && false -> false
+                                        flase && true -> false
+                                        false && false -> false
+
+             || (disjunção - Ou lógico): true || true -> true
+                                         true || false -> true
+                                         false || true -> true
+                                         false || false -> false  
+
+             Primeiro se faz os operadores aritméticos, depois os relacionais e por último os lógicos
+             Primeiro se faz o !, depoi o && e por último o ||
+
+    ternário: 
+    
+
