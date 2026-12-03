@@ -9,3 +9,50 @@ O design é CSS
 A interatividade do lado do cliente é usado a linguagem JavaScript
 
 Unir o conteúdo, o estilo e a interatividade para desenvolver um site
+
+/*Comentário
+de
+múltiplas
+linhas
+*/
+
+um sinal de igual irá ser o recebe.
+exemplo: 
+    vaga a1 = carro1
+
+o null será nulo, irá ficar sem nada.
+exemplo:
+    vaga a1 = null
+
+variável irá ser var ou let. Os nomes serão o que vier logo após o var e depois do recebe (=) será o valor que as variáveis irão receber. 
+exemplo:
+    var n1 =5
+    var n2 = 8.5
+    var n3 = 15
+
+Existem variáveis de tamanho diferentes, como os de strings, que tenho que colocar os textos entre aspas, podendo ser a simples, a dupla ou a crase
+exemplo:
+    var s1 = "JavaScript"
+    var s2 = 'Curso em Vídeo'
+    var s3 = `Guanabara`
+
+O nome de cada variável é chamado de identificador, podendo começar com letra, $ ou _, não pode comçar com números, é possíveç usar letras ou números, é possível usar acentos e símbolos, não podem conter espaços e não podem ser palavras reservadas
+Dicas para nomes de identificadores:
+    Maiúscuçlas e minúsculas fazemk diferença
+    Tentar escolher nomes coerentes para as variáveis
+
+Variáveis servem para armazenar dados:
+    como números inteiros, números reais, mas o JavaScript não difere os tipos inteiros e reias, todos são do tipo number
+        O tipo number tem dois valores internos importantes: Infinity e o Not a Number (NaN)
+    como o tipo string, cadeia de caracteres, poderm ser compostos por números
+    como o tipo boolean, true e false
+    como o tipo null que é um objeto
+    como o tipo undefined
+    como o tipo object, tem o valor interno: array e vários outros
+    como o tipo function
+
+O typeof serve para saber o tipo da variável
+
+Para entrar no node pelo vscode, digitar node e para sair .exit
+Para sair do terminal digitar exit
+Limpar a tela control + l, tanto para o node e para o terminal
