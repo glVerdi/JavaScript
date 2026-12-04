@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ept-brn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos DOM</title>
+    <style>
+        div#area{
+            font: normal 20pt Arial;
+            background: rgb(42, 139, 42);
+            color: white;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="area"> 
+        Interaja...
+    </div> 
+
+    <script>
+        var a = window.document.getElementById('area') // o método getElementById vai pegar o elemento que tem o id area, funciona para todas as funções que estão dentro do script, ou seja, o elemento area vai ser chamado para todas as funções
+        a.addEventListener("click", clicar) // o método addEventListener vai adicionar um evento, neste caso o evento click, que vai chamar a função clicar
+        a.addEventListener("mouseenter", entrar) // o método addEventListener vai adicionar um evento, neste caso o evento mouseenter, que vai chamar a função entrar
+        a.addEventListener("mouseout", sair) // o método addEventListener vai adicionar um
+        
+        function clicar() {
+            a.innerText = 'Clicou!' // innerText vai alterar o texto do elemento, irá aparecer quando clicar em cima do elemento
+            a.style.background = "red"
+        }
+        function entrar() {
+            a.innerText = 'Entrou!' // innerText vai alterar o texto do elemento, irá aparecer quando passar o mouse em cima do elemento
+        }
+        function sair () {
+            a.innerText = 'Saiu!' // innerText vai alterar o texto do elemento, irá aparecer quando tirar o mouse de cima do elemento
+            a.style.background = "green"
+        }
+    </script>
+    
+</body>
+</html>

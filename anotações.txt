@@ -122,4 +122,6 @@ Posso navegar dentro dessa árvore da meneira que achar melhor
         por Seletor: querySelector() e querySelectorAll()
 Toda div é representado por uma #
 Toda classe é representada por um .
+Eventos: Tudo o que pode acontecer com cada elemento. Pode ser colocados no html ou no JS (colocando um addEventListener("ação", função))
+Função: Serão executadas somente quando um evento ocorrer, colocar function nomeDaAcao(parametros){}
 
