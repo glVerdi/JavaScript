@@ -16,9 +16,18 @@
     <h1>Iniciando estudos DOM</h1>
     <P>Aqui vai o resultado</P>
     <p>Aprendendo a usar o <strong>DOM</strong> em JavaScript.</p>
-    <div>Clique em mim</div>
+    <div id="msg">Clique em mim</div>
     <script>
-
-    </script>
+        var corpo = window.document.body // pega o elemento <body> do documento
+        var p1 = window.document.getElementsByTagName('p')[0] // pega o primeiro elemento <p> do documento
+        /*
+        var d = window.document.getElementById('msg') // pega o elemento <div> com id="msg"
+        d.style.background = 'green' // altera a cor de fundo do elemento <div>
+        d.innerText = 'Estou aguardando...' // altera o texto do elemento <div>
+        */
+       var d = window.document.querySelector('div#msg') // pega o elemento <div> com id="msg" usando querySelector
+       d.style.background = 'blue' // altera a cor de fundo do elemento <div>
+        
+        </script>
 </body>
 </html>

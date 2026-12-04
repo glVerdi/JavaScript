@@ -106,6 +106,20 @@ Operadores:
 
     ternário: média >= 7.0 ? 'Aprovado' : "Reprovado" -> Se o a méida for maior ou igual a 7, mostra aprovado senão mostra reprovado
 
-Conhecem o DOM (Document Object Model): Vertente web do JS, para o qual a linguagem foi criada, está dentro do navegador, o conjunto de objetos o JS, no tratamento de componentes visuais
-    
+Conhecem o DOM (Document Object Model): Vertente web do JS, para o qual a linguagem foi criada, está dentro do navegador, o conjunto de objetos o JS, no tratamento de componentes visuais, está presente quando estou rodadndo JS dentro do navegador
+    Árvore DOM: começa da raíz - window - tudo dentro do JS está dentro do objeto window. Dentro dele tem vários outros objetos, como por exemplo: location, document, history 
+    Dentro do document tem o obejeto html e dentro do html tem mais dois objetos, o head e o body
+    Dentro de head tem várias tags, como meta e title
+    Dentro do body tem várias  tags, como h1, p, p, div
+    Dentro do segundo parágrafo tem a tag strong
+Posso navegar dentro dessa árvore da meneira que achar melhor
+    Tem 5 métodos de acessos aos elementos, que é tudo que está na árvore
+        por Tag: getElementsByTagName() - seleciona mais de um objeto, se tem mais de um objeto do mesmo tipo, colocar após o (), o [], com o indice de uqal tag é, se for o primeiro é 0
+            exemplo: var p1 = window.document.getElementsByTagName('p')[0]
+        por ID: getElementById()
+        por Nome: getElementsByName()
+        por Classe: getElementsByClassName()
+        por Seletor: querySelector() e querySelectorAll()
+Toda div é representado por uma #
+Toda classe é representada por um .
 
