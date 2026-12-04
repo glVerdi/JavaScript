@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>País em que mora</title>
+</head>
+<body>
+    <h1>Seu país</h1>
+    País em que mora: <input type="text" name="txtpais" id="txtpais">
+    <input type="button" value="verificar" onclick="verificar()"> 
+    <div id="res"></div>
+    <script>
+        function verificar() {
+            var txtp = window.document.getElementById('txtpais')
+            var res = window.document.getElementById('res')
+            res.innerHTML = `<p>Você mora em <strong>${txtp.value}</strong></p>`
+            if (txtp.value == 'Brasil') {
+                res.innerHTML += `<p>Você é <strong>BRASILEIRO</strong></p>`   
+            } else {
+                res.innerHTML += `<p>Você é <strong>ESTRANGEIRO</strong></p>`
+            }
+        }
+    </script>
+</body>
+</html>

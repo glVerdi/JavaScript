@@ -125,3 +125,6 @@ Toda classe é representada por um .
 Eventos: Tudo o que pode acontecer com cada elemento. Pode ser colocados no html ou no JS (colocando um addEventListener("ação", função))
 Função: Serão executadas somente quando um evento ocorrer, colocar function nomeDaAcao(parametros){}
 
+Condições: Se acontecer uma coisa, faço uma coisa senão faço outra coisa 
+    simples: if(condição) {}, nada acontece se for falsa
+    composta: if (condição){condição verdadeira} else {condição falsa}
