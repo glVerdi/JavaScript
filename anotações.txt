@@ -149,3 +149,7 @@ Variáveis compostas: São arrays/vetor - conseguem armazenar vários valores po
     Saber o comprimento de um array: num.length
     Coloca os elementos em ordem crescente - num.sort()
     Buscar valores dentro do vetor: num.indexOf(7) - retorna qual a posição em que ele está e se não tiver aquele valor dentro do vetor ele retorna -1
+
+Funções: Precisa de uma chamada, precisa de parâmetros, gera uma ação e gera retorno. Nem toda função usa parâmetros e nem todas tem retornos
+    São ações executadas assim que são chamadas ou em decorrência de algum evento
+    Uma função pode receber parâmetros e retornar um resultado
