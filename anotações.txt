@@ -143,3 +143,9 @@ Repetições/Laços/Iterações: estruras de controle - sequência, executa um p
     Teste lógico no início - enquando a condição for verdadeira vai executando a condição, formando um loop e se for falso o laço é quebrado e vai para o fim - while (condição) {} 
     Teste lógico no final - primeiro executa o bloco e depois faz o teste e se o teste for verdadeiro, volta no início e executa o loop, enquanto o teste é verdade se for falso o laço é quebrado e vai para o fim - do {} while(condição)
     Com variável de controle - primeiro faz a inicialização e o teste lógico e se o teste for verdadeiro, executa o bloco, e volta fazendo um incremento e acontece isso até o teste lógico for falso - for (inicio; teste; incremento) {}- sabe o limite das execuções
+
+Variáveis compostas: São arrays/vetor - conseguem armazenar vários valores por vez. let auto = [carro1, carro2, carro3], eles recebem índices, começando sempre me zero. Tem vários elementos, cada elemento é composto por seu valor e uma chave de identificação
+    Acrescentar mais um espaço: num[3] = carro4. Acrescenta na posição 3. num.push(7) - acrescenta na última posição
+    Saber o comprimento de um array: num.length
+    Coloca os elementos em ordem crescente - num.sort()
+    Buscar valores dentro do vetor: num.indexOf(7) - retorna qual a posição em que ele está e se não tiver aquele valor dentro do vetor ele retorna -1
