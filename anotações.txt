@@ -138,3 +138,8 @@ Condições: Se acontecer uma coisa, faço uma coisa senão faço outra coisa
             case valor 3:
                 break
             default - se não for nenhum dos outros valores, faz esse
+
+Repetições/Laços/Iterações: estruras de controle - sequência, executa um passo depois do outro.
+    Teste lógico no início - enquando a condição for verdadeira vai executando a condição, formando um loop e se for falso o laço é quebrado e vai para o fim - while (condição) {} 
+    Teste lógico no final - primeiro executa o bloco e depois faz o teste e se o teste for verdadeiro, volta no início e executa o loop, enquanto o teste é verdade se for falso o laço é quebrado e vai para o fim - do {} while(condição)
+    Com variável de controle - primeiro faz a inicialização e o teste lógico e se o teste for verdadeiro, executa o bloco, e volta fazendo um incremento e acontece isso até o teste lógico for falso - for (inicio; teste; incremento) {}- sabe o limite das execuções
