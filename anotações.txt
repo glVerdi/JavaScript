@@ -128,3 +128,13 @@ Função: Serão executadas somente quando um evento ocorrer, colocar function n
 Condições: Se acontecer uma coisa, faço uma coisa senão faço outra coisa 
     simples: if(condição) {}, nada acontece se for falsa
     composta: if (condição){condição verdadeira} else {condição falsa}
+    aninhadas: um if dentro de outro if
+    múltipla: serve para valores fixos - tem a possibilidade de vários valores 
+        switch(expressão) {}
+            case valor 1: 
+                break
+            case valor 2:
+                break - quando bater no break, vai lá baixo
+            case valor 3:
+                break
+            default - se não for nenhum dos outros valores, faz esse
